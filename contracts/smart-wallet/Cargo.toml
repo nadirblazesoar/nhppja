@@ -1,0 +1,32 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "smart-wallet"
+version = "1.1.0"
+authors.workspace = true
+license.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[features]
+testutils = []
+
+[dependencies]
+soroban-sdk = { workspace = true }
+smart-wallet-interface = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde-json-core = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+stellar-strkey = { workspace = true }
+ed25519-dalek = { workspace = true }
+p256 = { workspace = true }
+sha2 = { workspace = true }
+base64 = { workspace = true }
+proptest = { workspace = true }
+sample-policy = { workspace = true, features = ["testutils"] }
+example-contract = { workspace = true, features = ["testutils"] }

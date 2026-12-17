@@ -1,0 +1,16 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Cloudflare Pages config for the demo (audit #597: "deploy broken-as-scripted —
+# no wrangler.toml anywhere; deploy:demo has no project/output dir").
+#
+# `deploy:demo` in the root package.json runs `npx wrangler pages deploy` FROM
+# THE REPO ROOT with no arguments, so the config it needs must live here. With
+# `name` + `pages_build_output_dir` set, that script now resolves the project
+# and the built assets directory without extra flags.
+#
+# Build the demo first (`pnpm run build:demo` -> demo/dist), then deploy.
+name = "passkey-kit-demo"
+pages_build_output_dir = "demo/dist"
+compatibility_date = "2024-12-01"
+
+# `deploy:demo:prod` publishes the built assets from the configured `main`
+# production branch. Pages treats every other branch as a preview deployment.

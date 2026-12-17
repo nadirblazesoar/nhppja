@@ -1,0 +1,5 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[toolchain]
+channel = "1.94.0"
+targets = ["wasm32v1-none"]
+components = ["rustc", "cargo", "rustfmt", "clippy", "rust-src"]
